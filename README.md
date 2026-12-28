@@ -1,4 +1,4 @@
-# Leetcode Solutions
+# LeetCode Solutions
 
 [Problem Lists](https://www.leetcod.ing/)
 
