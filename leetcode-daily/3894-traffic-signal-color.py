@@ -2,8 +2,6 @@
 # Link: https://leetcode.com/problems/traffic-signal-color/?envType=daily-question&envId=2026-12-28
 # Difficulty: Easy
 # Topic: String
-# Time Complexity: O(1)
-# Space Complexity: O(1)
 
 class Solution:
     def trafficSignal(self, timer: int) -> str:

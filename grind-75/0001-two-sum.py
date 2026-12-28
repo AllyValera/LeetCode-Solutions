@@ -2,8 +2,6 @@
 # Link: https://leetcode.com/problems/two-sum/
 # Difficulty: Easy
 # Topic: Arrays, Hash Tables
-# Time Complexity: O(n)
-# Space Complexity: O(n)
 
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
@@ -33,6 +31,7 @@ class Solution:
 # impact this.
 
 # ------------------------------------------------------------------------------
+
 # Java Code
 # class Solution {
 #     public int[] twoSum(int[] nums, int target) {
