@@ -4,7 +4,7 @@
 # Topic: Arrays
 
 class Solution:
-    def getConcatenation(self, nums: List[int]) -> List[int]:
+    def getConcatenation(self, nums: list[int]) -> list[int]:
         return nums + nums
 
 # Time Complexity: O(n)
@@ -18,7 +18,7 @@ class Solution:
 # ------------------------------------------------------------------------------
 
 class Solution:
-    def getConcatenation(self, nums: List[int]) -> List[int]:
+    def getConcatenation(self, nums: list[int]) -> list[int]:
         sol = [0] * 2 * len(nums)
 
         for i in range(len(nums)):
@@ -39,7 +39,7 @@ class Solution:
 # ------------------------------------------------------------------------------
 
 class Solution:
-    def getConcatenation(self, nums: List[int]) -> List[int]:
+    def getConcatenation(self, nums: list[int]) -> list[int]:
         # Modifies the existing list in place
         nums.extend(nums)
 
