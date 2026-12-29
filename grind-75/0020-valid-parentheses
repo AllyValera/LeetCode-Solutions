@@ -34,3 +34,32 @@ class Solution:
 
 # Space Complexity: O(n)
 # In the worst case, all characters are added to the stack.
+
+# ------------------------------------------------------------------------------
+
+# Java Code
+# class Solution {
+#     public boolean isValid(String s) {
+#         Deque<Character> opens = new ArrayDeque<>();
+#         Map<Character, Character> closeToOpen = Map.of(
+#             '}', '{',
+#             ']', '[',
+#             ')', '('
+#         );
+
+#         for(char c : s.toCharArray()) {
+#             if(closeToOpen.containsKey(c)) {
+#                 if(opens.isEmpty() || opens.peek() != closeToOpen.get(c)) {
+#                     return false;
+#                 }
+
+#                 opens.pop();
+#             }
+#             else {
+#                 opens.push(c);                
+#             }
+#         }
+
+#         return opens.isEmpty();
+#     }
+# }
