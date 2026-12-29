@@ -30,7 +30,8 @@ class Solution:
         return not stack
 
 # Time Complexity: O(n)
-# We iterate through each character in the string exactly once and perform constant-time stack operations for each character.
+# We iterate through each character in the string exactly once and perform constant
+# time stack operations for each character.
 
 # Space Complexity: O(n)
 # In the worst case, all characters are added to the stack.
