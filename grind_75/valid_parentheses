@@ -5,7 +5,7 @@
 
 class Solution:
     def isValid(self, s: str) -> bool:
-        stack = []
+        stack = deque()
 
         for c in s:
             if c == "{" or c == "[" or c == "(":
@@ -35,6 +35,34 @@ class Solution:
 
 # Space Complexity: O(n)
 # In the worst case, all characters are added to the stack.
+
+# ------------------------------------------------------------------------------
+
+class Solution:
+    def isValid(self, s: str) -> bool:
+        stack = []
+
+        for c in s:
+            if c == "{" or c == "[" or c == "(":
+                stack.append(c)
+                continue
+
+            prev = ""
+
+            if stack:
+                prev = stack[-1]
+            else:
+                return False
+
+            if (c == "]" and prev == "[")\
+            or (c == "}" and prev == "{")\
+            or (c == ")" and prev == "("):
+                stack.pop()
+                continue
+            else:
+                return False
+
+        return not stack
 
 # ------------------------------------------------------------------------------
 
