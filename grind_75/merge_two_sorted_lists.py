@@ -8,7 +8,7 @@ class ListNode:
     def __init__(self, val=0, next=None):
         self.val = val
         self.next = next
-        
+
 class Solution:
     def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
         if not list1:
@@ -45,10 +45,12 @@ class Solution:
 # Each node in both linked lists is visited exactly once
 
 # Space Complexity: O(n+m)
-# This includes the merged output list, but auxiliary space is 
-# O(1) because only one new node (-1) is created and the rest 
-# already exist
+# This includes the merged output list, but auxiliary space is O(1) because only 
+# one new node (-1) is created and the rest already exist
 
+# ------------------------------------------------------------------------------
+
+# Java Code
 # class Solution {
 #     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
 #         ListNode start = new ListNode(-1);
