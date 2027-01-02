@@ -9,7 +9,7 @@ class TreeNode:
         self.val = val
         self.left = left
         self.right = right
-        
+
 class Solution:
     def invertTree(self, root: TreeNode | None) -> TreeNode | None:
         if root != None:
@@ -26,5 +26,9 @@ class Solution:
 
 # Space Complexity: O(n)
 # Space for the call stack
-# Worst case is O(n) if the tree isn't balanced. In worst case (straight line of nodes), the amount of functions calls on the call stack would be equal to the amount of nodes because no function call would be able to be popped off the call stack until the function call with the deepest node has been completed.
+# Worst case is O(n) if the tree isn't balanced. In worst case (straight 
+# line of nodes), the amount of functions calls on the call stack would be 
+# equal to the amount of nodes because no function call would be able to be 
+# popped off the call stack until the function call with the deepest node 
+# has been completed.
 # Balanced tree would be O(log n) because that is approximately the height
